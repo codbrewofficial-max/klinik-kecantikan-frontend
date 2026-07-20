@@ -7,21 +7,36 @@ export interface SiteConfig {
   value_props: string[];
 }
 
-export interface Item {
-  title: string;
+export interface Treatment {
   slug: string;
   category: string;
-  price?: number;
+  title: string;
   summary: string;
-  images: string[];
-  body: string;
+  price_from: number;
+  duration: string;
+  detail: string;
 }
 
-export interface ItemMeta {
-  title: string;
+export interface FaqItem {
+  q: string;
+  a: string;
+}
+
+export interface BeforeAfterEntry {
   slug: string;
-  category: string;
-  price?: number;
-  summary: string;
-  images: string[];
+  concern: string;
+  note: string;
+  before: string;
+  after: string;
+}
+
+export interface Testimonial {
+  name: string;
+  role: string;
+  quote: string;
+}
+
+export interface WhyBenefit {
+  title: string;
+  body: string;
 }

@@ -1,23 +1,23 @@
 ---
-site_name: "Nama Situs Anda"
+site_name: "Klinik Radia Aesthetic"
 wa_number: "6281234567890"
-address: "Alamat usaha Anda, Kota"
-business_hours: "Senin - Sabtu, 09:00 - 17:00"
+address: "Jl. Gejayan (Affandi) No. 12, Sleman, Yogyakarta"
+business_hours: "Selasa - Minggu, 10:00 - 19:00 WIB"
 isPaid: false
 value_props:
-  - "Layanan ramah & profesional"
-  - "Harga transparan tanpa biaya tersembunyi"
-  - "Respons cepat via WhatsApp"
+  - "Konsultasi kulit personal di awal setiap treatment"
+  - "Rekomendasi berbasis kondisi kulit aktual, bukan paket pukul rata"
+  - "Pencatatan progress untuk follow-up yang terukur"
 ---
 
-# Tentang Situs Ini
+# Klinik Radia Aesthetic
 
-Isi deskripsi umum situs di sini. File ini adalah konfigurasi generik yang akan
-diganti setiap kali repo ini di-clone untuk klien baru. Jangan hardcode konten
-spesifik jenis usaha di dalam komponen — ubah file ini saja.
+Klinik perawatan wajah dan kulit non-bedah di Gejayan, Sleman. Didirikan 2021 oleh
+dr. Radia Anindya dengan pendekatan evidence-based skincare.
 
 ## Catatan
 
-- `isPaid: false` → situs belum dilunasi: robots `noindex, nofollow` dan watermark
-  penuh tampil di konten + gambar.
-- `isPaid: true` → situs lunas: robots `index, follow` dan watermark hanya di footer.
+- `isPaid: false` → situs belum dilunasi: robots `noindex, nofollow`, watermark
+  penuh, dan halaman "Kenapa Pakai Website Ini?" di-redirect ke Beranda.
+- `isPaid: true` → situs lunas: robots `index, follow`, watermark hanya di footer,
+  halaman "Kenapa Pakai Website Ini?" dapat diakses penuh.

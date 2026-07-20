@@ -2,6 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+}
+
 body {
-  @apply bg-white text-gray-900 antialiased;
+  @apply bg-canvas text-ink antialiased font-sans;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+/* Thin precise hairline divider — reflects clinical precision */
+.hairline {
+  @apply border-t border-line;
+}
+
+/* Soft rounded image framing for warmth */
+.img-soft {
+  @apply rounded-soft object-cover;
 }
